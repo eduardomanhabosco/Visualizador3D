@@ -1,0 +1,32 @@
+# piramide.obj
+# Pirâmide de base quadrada, 5 vértices, 5 faces
+# (testa face triangular f v//vn e quad na base)
+mtllib materiais.mtl
+
+v  0.0  1.0  0.0
+v -1.0 -1.0 -1.0
+v  1.0 -1.0 -1.0
+v  1.0 -1.0  1.0
+v -1.0 -1.0  1.0
+
+# Faces laterais (triângulos sem normais — serão calculadas pelo programa)
+g lateral_frente
+usemtl Vermelho
+f 1 5 4
+
+g lateral_direita
+usemtl Verde
+f 1 4 3
+
+g lateral_tras
+usemtl Azul
+f 1 3 2
+
+g lateral_esquerda
+usemtl Amarelo
+f 1 2 5
+
+# Base (quad — testa fan triangulation)
+g base
+usemtl Cinza
+f 2 3 4 5

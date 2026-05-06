@@ -1,0 +1,30 @@
+# octaedro.obj
+# Octaedro regular — 6 vértices, 8 faces triangulares
+mtllib materiais.mtl
+
+v  0.0  1.0  0.0
+v  0.0 -1.0  0.0
+v  1.0  0.0  0.0
+v -1.0  0.0  0.0
+v  0.0  0.0  1.0
+v  0.0  0.0 -1.0
+
+# Hemisfério superior
+usemtl Vermelho
+f 1 5 3
+usemtl Verde
+f 1 3 6
+usemtl Azul
+f 1 6 4
+usemtl Amarelo
+f 1 4 5
+
+# Hemisfério inferior
+usemtl Magenta
+f 2 3 5
+usemtl Ciano
+f 2 6 3
+usemtl Laranja
+f 2 4 6
+usemtl Roxo
+f 2 5 4
